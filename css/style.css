@@ -954,3 +954,33 @@ a {
   color: var(--grey);
   font-size: 0.9rem;
 }
+
+/* ==========================================================================
+   Thank you page
+   ========================================================================== */
+.thanks {
+  background: var(--lavender-pale);
+}
+
+.thanks__inner {
+  max-width: 42rem;
+  text-align: center;
+}
+
+.thanks__icon {
+  margin-bottom: var(--space-sm);
+  font-size: 3.5rem;
+  color: var(--purple);
+}
+
+.thanks__inner > p {
+  margin-block: 1rem;
+}
+
+.thanks__inner .button {
+  margin-top: var(--space-sm);
+}
+
+.thanks__inner a:not(.button) {
+  color: var(--purple);
+}
