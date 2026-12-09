@@ -990,3 +990,8 @@ a {
 .thanks__inner a:not(.button) {
   color: var(--purple);
 }
+
+.contact-form__status {
+  margin-bottom: var(--space-sm);
+  font-weight: 700;
+}

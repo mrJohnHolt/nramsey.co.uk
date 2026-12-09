@@ -33,3 +33,31 @@ document.querySelectorAll('.reveal').forEach((element) => {
   element.style.transitionDelay = `${siblings.indexOf(element) * 200}ms`;
   revealObserver.observe(element);
 });
+
+const contactForm = document.querySelector('.contact-form');
+
+if (contactForm) {
+  const status = contactForm.querySelector('.contact-form__status');
+  const submitButton = contactForm.querySelector('button[type="submit"]');
+
+  contactForm.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    status.hidden = true;
+    submitButton.disabled = true;
+    submitButton.textContent = 'Sending...';
+
+    try {
+      const response = await fetch(contactForm.action, {
+        method: 'POST',
+        body: new FormData(contactForm),
+        headers: { Accept: 'application/json' }
+      });
+      if (!response.ok) throw new Error('Form submission failed');
+      window.location.href = 'thank-you.html';
+    } catch (error) {
+      status.hidden = false;
+      submitButton.disabled = false;
+      submitButton.textContent = 'Send message';
+    }
+  });
+}
