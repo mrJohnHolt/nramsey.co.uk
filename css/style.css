@@ -968,8 +968,14 @@ a {
 }
 
 .thanks__icon {
-  margin-bottom: var(--space-sm);
-  font-size: 3.5rem;
+  display: grid;
+  place-items: center;
+  width: 5rem;
+  height: 5rem;
+  margin: 0 auto var(--space-md);
+  border-radius: 50%;
+  background: var(--lavender);
+  font-size: 2rem;
   color: var(--purple);
 }
 
