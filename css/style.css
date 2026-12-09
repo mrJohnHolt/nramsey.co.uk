@@ -919,3 +919,38 @@ a {
     gap: var(--space-xl);
   }
 }
+
+/* ==========================================================================
+   Legal pages
+   ========================================================================== */
+.legal__inner {
+  max-width: 46rem;
+}
+
+.legal h1 {
+  margin-bottom: var(--space-xs, 0.5rem);
+}
+
+.legal h2 {
+  margin-top: var(--space-lg);
+  font-size: 1.6rem;
+}
+
+.legal p,
+.legal ul {
+  margin-top: 0.75rem;
+}
+
+.legal ul {
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+
+.legal a {
+  color: var(--purple);
+}
+
+.legal__updated {
+  color: var(--grey);
+  font-size: 0.9rem;
+}
